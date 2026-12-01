@@ -1,0 +1,128 @@
+
+/* ============================================================
+   CS2623 SSP01 - main.css
+   Author: Rodgers, Joshua
+   ============================================================
+
+   COLORS
+   Background:    #F5F5F5 (light gray)
+   Header:        #1B2A6B (navy)
+   Text:          #222222 (near-black)
+   Nav buttons:   #006B7D (teal)
+   Footer:        #E0E0E0 (light gray)
+   Links:         #0000EE (blue)
+   Visited:       #551A8B (purple)
+   Active:        #CC0000 (red)
+
+   TYPOGRAPHY
+   Body:          Calibri, Tahoma, Verdana, Arial
+   Headers:       Times New Roman, Georgia, serif
+   Navigation:    Tahoma, Verdana, Arial
+   ============================================================ */
+
+
+/* General webpage appearance */
+
+body {
+    background-color: #F5F5F5;
+    color: #222222;
+    font-family: Calibri, Tahoma, Verdana, Arial, sans-serif;
+    font-size: 1em;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* Website header */
+
+header {
+    background-color: #1B2A6B;
+    color: #FFFFFF;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 2.2em;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 0;
+}
+
+
+/* Top navigation */
+
+#top-nav {
+    background-color: #006B7D;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 12px;
+    gap: 8px;
+}
+
+#top-nav a:link {
+    background-color: #006B7D;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-family: Tahoma, Verdana, Arial, sans-serif;
+    font-size: 0.85em;
+}
+
+#top-nav a:visited {
+    color: #FFFFFF;
+}
+
+#top-nav a:hover {
+    background-color: #1B2A6B;
+}
+
+#top-nav a:active {
+    background-color: #CC0000;
+}
+
+
+/* Main content area */
+
+main {
+    background-color: #FFFFFF;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #CCCCCC;
+}
+
+main h2,
+main h3 {
+    font-family: "Times New Roman", Georgia, serif;
+    color: #1B2A6B;
+}
+
+main a:link {
+    color: #0000EE;
+}
+
+main a:visited {
+    color: #551A8B;
+}
+
+main a:active {
+    color: #CC0000;
+}
+
+
+/* Website footer */
+
+footer {
+    background-color: #E0E0E0;
+    color: #222222;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 0.9em;
+}
