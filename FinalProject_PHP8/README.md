@@ -28,14 +28,6 @@ A PHP/MySQL web application featuring registration, login, session authenticatio
 6. Open `http://apollo.occc.edu/YOUR_USERNAME/FinalProject/` (replace with actual validated Apollo address) and test register → login → add → edit → delete → logout.
 7. If `Database unavailable` appears, verify credentials and whether Apache has the `pdo_mysql` extension. If PHP syntax errors appear, check you uploaded Apollo edition and not PHP8 edition.
 
-## Moodle submission
-
-Insert your VERIFIED Apollo URL using a link that opens a new window: `<a href="http://apollo.occc.edu/.../FinalProject/" target="_blank" rel="noopener noreferrer">CS2623 Final Project</a>`. Substitute the actual user-specific URL and test it. Upload files to Apollo **before** saving the Moodle link. Do not invent an Apollo URL.
-
-## GitHub
-
-Push the `FinalProject_PHP8` application and README, SQL schema, and your genuine `COPILOT_NOTES.md` to your course repo in at least five meaningful commits. Do not push secrets, database dumps containing accounts, or Apache log files. Ensure the correct folder is linked from the repo README.
-
 ## Security design
 
 - PDO named placeholders for every SQL operation; no SQL user data concatenated.
